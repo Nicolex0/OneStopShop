@@ -2,3 +2,10 @@
 body {background: #FFF5EE; }
 
 .top-header {background: #F68B1E; padding: 15px 40px 0 40px; }
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
