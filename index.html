@@ -22,7 +22,7 @@
     </header>
 
     <!-- Nav Bar -->
-     <nav class="nav-bar">
+    <nav class="nav-bar">
         <a href="#">All Categories</a>
         <a href="#">Promos</a>
         <a href="#">Fresh Food & Food Cupboard</a>
@@ -31,10 +31,10 @@
         <a href="#">Electronics</a>
         <a href="#">Home & Garden</a>
         <a href="#">Liquor</a>
-     </nav>
+    </nav>
 
      <!-- Slideshow -->
-      <div class="banner-slideshow">
+    <div class="banner-slideshow">
         <div class="banner-slide active">
             <img src="Banners/groceries.jpg" alt="Fresh Groceries">
         </div>
@@ -59,8 +59,64 @@
 
         <button class="prev" onclick="moveSlide(-1)">❮</button>
         <button class="next" onclick="moveSlide(1)">❯</button>
-      </div>
-    <section></section>
+    </div>
+
+    <div class="dots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+        <span class="dot" onclick="goToSlide(3)"></span>
+        <span class="dot" onclick="goToSlide(4)"></span>
+        <span class="dot" onclick="goToSlide(5)"></span>
+        <span class="dot" onclick="goToSlide(6)"></span>
+    </div>
+    <!-- TOP CATEGORIES WITH IMAGES -->
+    <section class="top-categories">
+        <h2>Top Categories</h2>
+        <div class="cat-grid">
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=200&q=80" alt="Electronics">
+                <p>Electronics</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=200&q=80" alt="Promos">
+                <p>Promos</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&q=80" alt="Health & Beauty">
+                <p>Health & Beauty</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=80" alt="Liquor">
+                <p>Liquor</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&q=80" alt="Fresh Food">
+                <p>Fresh Food</p>
+            </a>
+
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?w=200&q=80" alt="Food Cupboard">
+                <p>Food Cupboard</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=200&q=80" alt="Breakfast">
+                <p>Breakfast</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=200&q=80" alt="Homecare">
+                <p>Homecare</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&q=80" alt="Fresh Deals">
+                <p>Fresh Deals</p>
+            </a>
+            <a href="#" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&q=80" alt="Cafe">
+                <p>Cafe</p>
+            </a>
+        </div>
+    </section>
     <section></section>
     <footer></footer>
 <script src="script.js"></script>
