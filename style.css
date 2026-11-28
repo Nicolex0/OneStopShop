@@ -65,38 +65,126 @@ body {background: #FFF5EE; }
 
 /* Slideshow */
 .banner-slideshow {
-  position: relative;
-  max-width: 1200px;
-  margin: 20px auto 0 auto;
-  border-radius: 15px;
-  overflow: hidden;
-  height: 320px;
-  background: #eee;
+  position: relative !important;
+  max-width: 1200px !important;
+  margin: 20px auto 0 auto !important;
+  border-radius: 15px !important;
+  overflow: visible !important;
+  background: #fff !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  min-height: 0 !important;
 }
 
-.banner-slide { display: none; height: 100%; width: 100%; }
-.banner-slide.active { display: block; }
-.banner-slide img { width: 100%; height: 100%; object-fit: cover; }
-prev, .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: white;
-  border: none;
-  padding: 12px 16px;
-  border-radius: 50%;
-  cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-  z-index: 10;
+.banner-slide {
+  display: none !important;
+  width: 100% !important;
+  height: auto !important;
 }
 
-/* Both on the RIGHT */
+.banner-slide.active {
+  display: block !important;
+}
+
+.banner-slide img {
+  width: 100% !important;
+  height: auto !important;
+  display: block !important;
+  object-fit: contain !important;
+}
+
+.banner-slideshow {
+  position: relative !important;
+}
+
+.prev, .next {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  background: white !important;
+  border: none !important;
+  padding: 12px 16px !important;
+  border-radius: 50% !important;
+  cursor: pointer !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2) !important;
+  z-index: 10 !important;
+}
+
 .prev {
-  right: 65px; /* left arrow, a bit more inside */
-  left: auto;
+  left: 15px !important;
+  right: auto !important;
 }
 
 .next {
-  right: 15px; /* right arrow, at the very edge */
-  left: auto;
+  right: 15px !important;
+  left: auto !important;
+}
+
+.dots { text-align: center; margin: 12px 0; }
+.dot { display: inline-block; width: 12px; height: 12px; margin: 0 5px; background: #ccc; border-radius: 50%; cursor: pointer; }
+.dot.active { background: #ff6b00; width: 28px; border-radius: 10px; }
+
+/* === TOP CATEGORIES - IMAGE CARDS === */
+.top-categories {
+  max-width: 1200px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+.top-categories h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.cat-card {
+  background: #fffaf3;
+  border-radius: 15px;
+  padding: 16px 10px;
+  text-align: center;
+  text-decoration: none;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+
+.cat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.cat-card img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%; /* round image like Naivas */
+  background: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.cat-card p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .cat-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .cat-card img {
+    width: 60px;
+    height: 60px;
+  }
 }
