@@ -16,7 +16,7 @@
             <!-- HEADER LINKS -->
             <div class="header-links">
                 <a href="#">Login</a>
-                <a href="#">Cart 🛒</a>
+                <a href="#">Cart 🛒<span id="cart-count">0</span></a>
             </div>
         </div>
     </header>
@@ -117,7 +117,69 @@
             </a>
         </div>
     </section>
-    <section></section>
+    <!-- FEATURED PRODUCTS -->
+    <section class="products-section">
+        <h2>Featured Products</h2>
+        <div class="product-row" id="productRow">
+
+            <div class="product-card">
+                <div class="product-img">
+                    <span class="badge">Online Exclusive</span>
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80" alt="Basmati Rice">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 1,825</p>
+                <p class="p-name">Sunrice Basmati Rice 5Kg</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6efe?w=400&q=80" alt="Chicken">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 599 <span class="old-price">KES 879</span></p>
+                <p class="p-name">Fresh Chicken Drumstick P-Kg</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?w=400&q=80" alt="Cooking Oil">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 1,600</p>
+                <p class="p-name">Rina Vegetable Oil 5L</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <span class="badge">Online Exclusive</span>
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80" alt="Apples">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 299 <span class="old-price">KES 399</span></p>
+                <p class="p-name">Apples Pinklady 6Pc</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <span class="badge">Online Exclusive</span>
+                    <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=400&q=80" alt="Grapes">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 499</p>
+                <p class="p-name">Fresh Red Seedless Grapes 500G</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=400&q=80" alt="Milk">
+                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 210</p>
+                <p class="p-name">Fresh Milk 2L</p>
+            </div>
+        </div>
+    </section>
     <footer></footer>
 <script src="script.js"></script>
 </body>
