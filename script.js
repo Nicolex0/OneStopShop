@@ -31,3 +31,24 @@ showSlide(0);
 setInterval(() => {
   showSlide(currentSlide + 1);
 }, 4000);
+
+// ADD TO CART FUNCTIONALITY
+let cartTotal = 0;
+
+function addToCart(btn) {
+  cartTotal++;
+  
+  // Update header cart number
+  document.getElementById('cart-count').textContent = cartTotal;
+
+  // Change + to number on that card (1, then 2, etc)
+  let qty = parseInt(btn.dataset.qty || 0) + 1;
+  btn.dataset.qty = qty;
+  btn.textContent = qty;
+  btn.classList.add('added');
+
+  // Show green toast like Naivas
+  const toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2000);
+}
