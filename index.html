@@ -6,6 +6,16 @@
     <title>OneStopShop</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
+<!-- CART DRAWER -->
+<div id="cartOverlay" onclick="closeCart()"></div>
+
+<div id="cartDrawer">
+    <div class="drawer-header">
+        <button class="close-btn" onclick="closeCart()">✕</button>
+        <h3>Shopping Cart</h3>
+    </div>
+</div>
 <body>
      <!-- TOP HEADER -->
     <header class="top-header">
@@ -16,7 +26,7 @@
             <!-- HEADER LINKS -->
             <div class="header-links">
                 <a href="#">Login</a>
-                <a href="#">Cart 🛒<span id="cart-count">0</span></a>
+                <a href="#" class="cart-link" onclick="openCart(); return false;">Cart 🛒<span id="cart-count">0</span></a>
             </div>
         </div>
     </header>
