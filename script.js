@@ -162,3 +162,8 @@ function closeCart() {
   document.getElementById('cartDrawer').classList.remove('open');
   document.getElementById('cartOverlay').classList.remove('show');
 }
+
+function scrollBrands(dir) {
+  const scrollBox = document.getElementById('brandScroll');
+  scrollBox.scrollBy({ left: dir * 320, behavior: 'smooth' });
+}
