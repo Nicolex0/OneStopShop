@@ -486,3 +486,48 @@ body {background: #FFF5EE; }
   font-weight: 700; 
   cursor: pointer; 
 }
+
+/* === SHOP BY BRAND === */
+.brand-section { max-width: 1200px; margin: 30px auto; padding: 0 15px; }
+.brand-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.brand-header h2 { font-size: 20px; margin: 0; }
+.brand-arrows { display: flex; gap: 8px; }
+.brand-arrows button {
+  width: 32px; height: 32px; border-radius: 50%;
+  border: none; background: #f2f2f2; font-size: 20px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+.brand-arrows button:hover { background: #e0e0e0; }
+
+.brand-scroll {
+  display: flex; gap: 15px; overflow-x: auto;
+  scroll-behavior: smooth; padding-bottom: 10px;
+  scrollbar-width: none;
+}
+.brand-scroll::-webkit-scrollbar { display: none; }
+
+/* THE FIX IS HERE - card is wider, tiles are shorter */
+.brand-card {
+  min-width: 220px; max-width: 220px;
+  background: #eef1f4; border-radius: 12px;
+  padding: 10px; display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.brand-tile {
+  background: #fff; border-radius: 8px;
+  height: 100px; /* taller tile so image can breathe */
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; padding: 8px; overflow: hidden;
+}
+.brand-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* this makes logo FIT the tile like product image fits product card */
+  display: block;
+}
+.brand-tile span {
+  font-size: 17px; text-align: center; width: 100%;
+}
+.brand-tile:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
