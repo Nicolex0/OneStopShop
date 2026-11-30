@@ -156,6 +156,7 @@
             </a>
         </div>
     </section>
+
     <!-- FEATURED PRODUCTS -->
     <section class="products-section">
         <h2>Featured Products</h2>
@@ -165,7 +166,7 @@
                 <div class="product-img">
                     <span class="badge">Online Exclusive</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5MdSRoOlf9RPESk8kJe10hZHPTnNgvbGSaluIBQBtw&s=10" alt="Basmati Rice">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Sunrice Basmati Rice 5Kg" data-price="1825" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5MdSRoOlf9RPESk8kJe10hZHPTnNgvbGSaluIBQBtw&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 1,825</p>
                 <p class="p-name">Sunrice Basmati Rice 5Kg</p>
@@ -174,7 +175,7 @@
             <div class="product-card">
                 <div class="product-img">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvG21Yvg3n7kVRREvBCDW8NsC0Yf1u06qEGoeFfdP2-g&s=10" alt="Chicken">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Fresh Chicken Drumstick P-Kg" data-price="599" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvG21Yvg3n7kVRREvBCDW8NsC0Yf1u06qEGoeFfdP2-g&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 599 <span class="old-price">KES 879</span></p>
                 <p class="p-name">Fresh Chicken Drumstick P-Kg</p>
@@ -183,17 +184,17 @@
             <div class="product-card">
                 <div class="product-img">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKJGOam3px8_rEgPUbCx6BXUFsfmHrxKI4Dp7iJgevXw&s=10" alt="Cooking Oil">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Rina Vegetable Oil 5L" data-price="1600" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKJGOam3px8_rEgPUbCx6BXUFsfmHrxKI4Dp7iJgevXw&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 1,600</p>
-                <p class="p-name">Rina Vegetable Oil 5L</p>
+                <p class="p-name">Rina Vegetable Oil 3L</p>
             </div>
 
             <div class="product-card">
                 <div class="product-img">
                     <span class="badge">Online Exclusive</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb-2cbkr26B27JW0TCyRGQ_Zv8BH0xqtG5kE87WCRI9g&s=10" alt="Apples">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Apples Pinklady 6Pc" data-price="299" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb-2cbkr26B27JW0TCyRGQ_Zv8BH0xqtG5kE87WCRI9g&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 299 <span class="old-price">KES 399</span></p>
                 <p class="p-name">Apples Pinklady 6Pc</p>
@@ -203,7 +204,7 @@
                 <div class="product-img">
                     <span class="badge">Online Exclusive</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbGDClcgmxNDPT_aFOBN3MCIWViQmntDeWeByQE0Fazw&s=10" alt="Grapes">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Fresh Red Seedless Grapes 500G" data-price="499" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbGDClcgmxNDPT_aFOBN3MCIWViQmntDeWeByQE0Fazw&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 499</p>
                 <p class="p-name">Fresh Red Seedless Grapes 500G</p>
@@ -212,10 +213,19 @@
             <div class="product-card">
                 <div class="product-img">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE03yoiAbNMc6t_5ifvjdIMy_R7XxU9sONHVukJc9sVQ&s=10" alt="Milk">
-                    <button class="add-btn" onclick="addToCart(this)">+</button>
+                    <button class="add-btn" data-name="Fresh Milk 2L" data-price="210" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE03yoiAbNMc6t_5ifvjdIMy_R7XxU9sONHVukJc9sVQ&s=10" onclick="addToCart(this)">+</button>
                 </div>
                 <p class="price">KES 210</p>
                 <p class="p-name">Fresh Milk 2L</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS0imuXB04UAbB90MqwGxJHcAzgNOznUc-auf6ihQbyg&s=10" alt="Baked Beans">
+                    <button class="add-btn" data-name="Kenylon Baked Beans In Tomato Sauce 420g" data-price="169" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS0imuXB04UAbB90MqwGxJHcAzgNOznUc-auf6ihQbyg&s=10" onclick="addToCart(this)">+</button>
+                </div>
+                <p class="price">KES 169</p>
+                <p class="p-name">Kenylon Baked Beans In Tomato Sauce 420g</p>
             </div>
         </div>
     </section>
