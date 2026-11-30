@@ -531,3 +531,88 @@ body {background: #FFF5EE; }
   font-size: 17px; text-align: center; width: 100%;
 }
 .brand-tile:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+
+/* === FOOTER - LIKE NAIVAS === */
+.footer {
+  background: #f2f2f2;
+  padding: 25px 20px 15px;
+  margin-top: 40px;
+  font-family: inherit;
+}
+
+.footer-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.footer-store-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.store-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
+.footer-socials {
+  order: 1;
+}
+
+.footer-store-btns {
+  order: 2;
+}
+
+.store-btn small { font-size: 11px; color: #555; }
+.store-btn b { font-size: 14px; }
+.store-icon img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-socials a {
+  width: 36px;
+  height: 36px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+}
+.footer-socials a:hover { background: #e0e0e0; }
+
+.footer-bottom {
+  text-align: center !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100%;
+}
+.footer-bottom p { font-size: 13px; margin: 0; color: #333; }
+
+@media (max-width: 600px) {
+  .footer-top { flex-direction: column; align-items: flex-start; }
+  .footer-qr { width: 65px; height: 65px; }
+}
