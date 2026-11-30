@@ -46,13 +46,14 @@ Built for fast loading, easy customization, and a clean shopping experience on m
 ---
 
 ## 📁 Project Structure
-OneStopShop/
-│
-├── index.html          # Main landing page (all sections)
-├── style.css           # All styles - header, products, brands, cart
-├── script.js           # Cart + scroll logic
-├── README.md           # This file
-└── Banners/            # Promotional banner images
+
+    OneStopShop/
+    │
+    ├── index.html          # Main landing page (all sections)
+    ├── style.css           # All styles - header, products, brands, cart
+    ├── script.js           # Cart + scroll logic
+    ├── README.md           # This file
+    └── Banners/            # Promotional banner images
 
 
 ## 📦 Sections Included
