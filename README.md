@@ -41,8 +41,7 @@ Built for fast loading, easy customization, and a clean shopping experience on m
 | **HTML5** | Page structure, sections, cart drawer |
 | **CSS3** | Layout (Flexbox + CSS Grid), responsive design, animations |
 | **JavaScript (Vanilla)** | Cart logic, scroll arrows, drawer toggle |
-| **Clearbit Logo API** | Brand logos |
-| **Unsplash** | Product images |
+| **Google Images** | Product images |
 
 ---
 
